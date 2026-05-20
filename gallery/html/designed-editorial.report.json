@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic-html-visualizer-open-source/gallery/examples/designed-editorial.manifest.json",
+  "chosen_profile": "designed-editorial",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/designed-editorial.html"
+  },
+  "recommendation": {
+    "manifest_title": "雨天城市漫步的观察手记",
+    "source_type": "article",
+    "signals": {
+      "block_count": 8,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 0,
+      "visual_count": 1,
+      "report_count": 1,
+      "block_types": [
+        "compare",
+        "key-points",
+        "paragraph",
+        "quote"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "editorial-warm",
+        "name": "Editorial Warm",
+        "score": 0.4,
+        "raw_score": 12.0,
+        "why": [
+          "matches block types: compare, key-points, paragraph, quote",
+          "matches text hints: essay, article"
+        ],
+        "risk": [
+          "avoid turning ordinary paragraphs into cards",
+          "use high-contrast feature panels sparingly"
+        ],
+        "signature_elements": [
+          "publication masthead line",
+          "short navy identity bar",
+          "rare dark formula stage with fine frame",
+          "section number plus hairline rule",
+          "open long-form prose rhythm"
+        ],
+        "preview_recipe": {
+          "one_screen": "show a short masthead, section rule, one dark formula stage, and one refined theorem/highlight note."
+        }
+      },
+      {
+        "profile": "research-atlas",
+        "name": "Research Atlas",
+        "score": 0.253,
+        "raw_score": 7.6,
+        "why": [
+          "matches block types: compare, key-points",
+          "research/report structure plus visuals"
+        ],
+        "risk": [
+          "needs enough structure to justify atlas treatment"
+        ],
+        "signature_elements": [
+          "research rail as concept index",
+          "notation table feeling",
+          "light atlas formula plate",
+          "structured section grid",
+          "reference/citation panels"
+        ],
+        "preview_recipe": {
+          "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+        }
+      },
+      {
+        "profile": "designed-editorial",
+        "name": "Designed Editorial",
+        "score": 0.19,
+        "raw_score": 5.7,
+        "why": [
+          "matches block types: compare",
+          "matches text hints: 视觉",
+          "visual/media/compare components present"
+        ],
+        "risk": [
+          "do not add unrelated decorative props",
+          "avoid small low-contrast accent text"
+        ],
+        "signature_elements": [
+          "numbered horizontal contents markers",
+          "content-grounded geometry line art",
+          "short designed navy head",
+          "stronger formula highlight",
+          "warm editorial body"
+        ],
+        "preview_recipe": {
+          "one_screen": "show numbered horizontal toc, a formula plate, and one source-grounded geometry/demo or comparison."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": {
+    "path": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/designed-editorial.html",
+    "bytes": 33609,
+    "h1_count": 1,
+    "feature_count": 3,
+    "horizontal_toc": true,
+    "profile": "designed-editorial",
+    "content_policy": "preserve-original",
+    "source_type": "article",
+    "extensions": "core",
+    "mathjax": false,
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "qa": {
+    "path": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/designed-editorial.html",
+    "basic": {
+      "path": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/designed-editorial.html",
+      "bytes": 33609,
+      "h1_count": 1,
+      "feature_count": 3,
+      "horizontal_toc": true,
+      "profile": "designed-editorial",
+      "content_policy": "preserve-original",
+      "source_type": "article",
+      "extensions": "core",
+      "mathjax": false,
+      "errors": [],
+      "warnings": [],
+      "ok": true
+    },
+    "info": {
+      "image_count": 0,
+      "source_count": 0,
+      "generated_visual_count": 0,
+      "has_inline_assets": false
+    },
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  }
+}

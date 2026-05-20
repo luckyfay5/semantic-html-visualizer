@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/examples/blackboard-studio.manifest.json",
+  "chosen_profile": "blackboard-studio",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/blackboard-studio.html"
+  },
+  "features": {
+    "editable": false,
+    "deploy": "none"
+  },
+  "recommendation": {
+    "manifest_title": "厨房基础课：认识常见刀工",
+    "source_type": "course-note",
+    "signals": {
+      "block_count": 9,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 2,
+      "problem_count": 0,
+      "visual_count": 0,
+      "report_count": 1,
+      "block_types": [
+        "key-points",
+        "paragraph",
+        "reflection-question",
+        "teacher-quote",
+        "warning"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "course-companion",
+        "name": "Course Companion",
+        "score": 0.4,
+        "raw_score": 12.0,
+        "why": [
+          "matches block types: reflection-question, teacher-quote",
+          "matches text hints: course",
+          "course/teacher/reflection blocks present"
+        ],
+        "risk": [
+          "avoid using for cold technical reports",
+          "do not invent reflection questions if source lacks them"
+        ],
+        "signature_elements": [
+          "teacher quote strip",
+          "annotation margin feeling",
+          "concept bridge block",
+          "reflection question ending",
+          "low warm hero"
+        ],
+        "preview_recipe": {
+          "one_screen": "show low course header, teacher quote strip, formula on grid paper, concept bridge, and reflection question."
+        }
+      },
+      {
+        "profile": "research-atlas",
+        "name": "Research Atlas",
+        "score": 0.177,
+        "raw_score": 5.3,
+        "why": [
+          "matches block types: key-points",
+          "research/report structure plus visuals"
+        ],
+        "risk": [
+          "needs enough structure to justify atlas treatment"
+        ],
+        "signature_elements": [
+          "research rail as concept index",
+          "notation table feeling",
+          "light atlas formula plate",
+          "structured section grid",
+          "reference/citation panels"
+        ],
+        "preview_recipe": {
+          "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+        }
+      },
+      {
+        "profile": "blackboard-studio",
+        "name": "Blackboard Studio",
+        "score": 0.17,
+        "raw_score": 5.1,
+        "why": [
+          "matches block types: teacher-quote",
+          "matches text hints: 课堂, 黑板"
+        ],
+        "risk": [
+          "check contrast on light semantic cards",
+          "avoid long text blocks on dark background"
+        ],
+        "signature_elements": [
+          "chalk formula board",
+          "dusty yellow teacher prompt",
+          "chalk-stroke borders",
+          "low-brightness blackboard texture",
+          "classroom thinking questions"
+        ],
+        "preview_recipe": {
+          "one_screen": "show chalkboard header, chalk formula block, teacher prompt, and a small source-grounded diagram/demo."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null,
+  "deploy": null
+}

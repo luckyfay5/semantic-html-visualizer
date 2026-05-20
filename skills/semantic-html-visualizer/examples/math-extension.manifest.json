@@ -1,0 +1,18 @@
+{
+  "title": "Bayes Rule as an Update Mechanism",
+  "subtitle": "Math extension example with MathJax and semantic formula blocks.",
+  "language": "en",
+  "source_type": "technical-note",
+  "extensions": ["math"],
+  "keywords": ["bayes", "probability", "formula"],
+  "sections": [
+    {
+      "title": "The update",
+      "blocks": [
+        {"type": "paragraph", "text": "Bayes rule expresses how a belief changes after observing evidence."},
+        {"type": "formula-block", "formula": "P(A|B)=\\frac{P(B|A)P(A)}{P(B)}", "label": "Bayes rule", "items": ["P(A) is the prior belief.", "P(B|A) links the evidence to the hypothesis."]},
+        {"type": "definition", "label": "Definition", "title": "Posterior", "text": "The posterior is the updated probability after the evidence is observed."}
+      ]
+    }
+  ]
+}

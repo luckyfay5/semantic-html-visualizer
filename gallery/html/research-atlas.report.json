@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic-html-visualizer-open-source/gallery/examples/research-atlas.manifest.json",
+  "chosen_profile": "research-atlas",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/research-atlas.html"
+  },
+  "recommendation": {
+    "manifest_title": "日本关西五日旅行路线图谱",
+    "source_type": "travel-reference",
+    "signals": {
+      "block_count": 6,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 0,
+      "visual_count": 1,
+      "report_count": 2,
+      "block_types": [
+        "key-points",
+        "note",
+        "paragraph",
+        "table"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "research-atlas",
+        "name": "Research Atlas",
+        "score": 0.453,
+        "raw_score": 13.6,
+        "why": [
+          "matches tone: reference",
+          "matches block types: key-points, table",
+          "matches text hints: map, 图谱, 概览",
+          "research/report structure plus visuals"
+        ],
+        "risk": [
+          "needs enough structure to justify atlas treatment"
+        ],
+        "signature_elements": [
+          "research rail as concept index",
+          "notation table feeling",
+          "light atlas formula plate",
+          "structured section grid",
+          "reference/citation panels"
+        ],
+        "preview_recipe": {
+          "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+        }
+      },
+      {
+        "profile": "broadsheet-dense",
+        "name": "Broadsheet Dense",
+        "score": 0.293,
+        "raw_score": 8.8,
+        "why": [
+          "matches mood: reference",
+          "matches block types: key-points, table",
+          "matches text hints: reference, 参考"
+        ],
+        "risk": [
+          "can feel too severe for warm education pages"
+        ],
+        "signature_elements": [
+          "newspaper-like rules",
+          "ledger/table density",
+          "slate formula blocks",
+          "compact theorem listing",
+          "strong black rule system"
+        ],
+        "preview_recipe": {
+          "one_screen": "show compact masthead, dense formula ledger, strong rules, and table/compare/theorem map rhythm."
+        }
+      },
+      {
+        "profile": "editorial-warm",
+        "name": "Editorial Warm",
+        "score": 0.153,
+        "raw_score": 4.6,
+        "why": [
+          "matches block types: key-points, paragraph"
+        ],
+        "risk": [
+          "avoid turning ordinary paragraphs into cards",
+          "use high-contrast feature panels sparingly"
+        ],
+        "signature_elements": [
+          "publication masthead line",
+          "short navy identity bar",
+          "rare dark formula stage with fine frame",
+          "section number plus hairline rule",
+          "open long-form prose rhythm"
+        ],
+        "preview_recipe": {
+          "one_screen": "show a short masthead, section rule, one dark formula stage, and one refined theorem/highlight note."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null
+}

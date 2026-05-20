@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "principle": "skill-generated visuals must satisfy declared contracts; source-provided content is preserved unless explicit review is requested",
+  "contracts": {
+    "quarter-circle": {
+      "extension": "math",
+      "claim": "right-angle-quarter-sector",
+      "severity": "error",
+      "required_tokens": [
+        "demo-square",
+        "90°",
+        "demo-arc",
+        "demo-fill"
+      ],
+      "forbidden_caption_terms": [
+        "acute angle",
+        "obtuse angle",
+        "锐角",
+        "钝角"
+      ],
+      "message": "quarter-circle must include a right-angle marker, 90° label, and quarter-sector arc/fill"
+    },
+    "angle-vector": {
+      "extension": "math",
+      "claim": "angle-between-rays-or-vectors",
+      "severity": "error",
+      "required_tokens": [
+        "demo-arc"
+      ],
+      "forbidden_caption_terms": [],
+      "message": "angle-vector must show two rays/vectors and an angle arc"
+    },
+    "projection": {
+      "extension": "math",
+      "claim": "orthogonal-projection",
+      "severity": "error",
+      "required_tokens": [
+        "demo-dashed",
+        "projection"
+      ],
+      "forbidden_caption_terms": [],
+      "message": "projection demo must show a projection line/foot and dashed perpendicular cue"
+    },
+    "curve-grid": {
+      "extension": "math",
+      "claim": "curve-on-coordinate-grid",
+      "severity": "error",
+      "required_tokens": [
+        "grid-line",
+        "curve"
+      ],
+      "forbidden_caption_terms": [],
+      "message": "curve-grid demo must show a coordinate grid and curve"
+    }
+  }
+}

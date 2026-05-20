@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic-html-visualizer-open-source/gallery/examples/research-minimal.manifest.json",
+  "chosen_profile": "research-minimal",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/research-minimal.html"
+  },
+  "recommendation": {
+    "manifest_title": "家用咖啡豆风味比较笔记",
+    "source_type": "research-brief",
+    "signals": {
+      "block_count": 6,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 0,
+      "visual_count": 2,
+      "report_count": 2,
+      "block_types": [
+        "note",
+        "paragraph",
+        "table"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "research-atlas",
+        "name": "Research Atlas",
+        "score": 0.223,
+        "raw_score": 6.7,
+        "why": [
+          "matches mood: research",
+          "matches block types: table",
+          "research/report structure plus visuals"
+        ],
+        "risk": [
+          "needs enough structure to justify atlas treatment"
+        ],
+        "signature_elements": [
+          "research rail as concept index",
+          "notation table feeling",
+          "light atlas formula plate",
+          "structured section grid",
+          "reference/citation panels"
+        ],
+        "preview_recipe": {
+          "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+        }
+      },
+      {
+        "profile": "designed-editorial",
+        "name": "Designed Editorial",
+        "score": 0.21,
+        "raw_score": 6.3,
+        "why": [
+          "matches block types: table",
+          "visual/media/compare components present"
+        ],
+        "risk": [
+          "do not add unrelated decorative props",
+          "avoid small low-contrast accent text"
+        ],
+        "signature_elements": [
+          "numbered horizontal contents markers",
+          "content-grounded geometry line art",
+          "short designed navy head",
+          "stronger formula highlight",
+          "warm editorial body"
+        ],
+        "preview_recipe": {
+          "one_screen": "show numbered horizontal toc, a formula plate, and one source-grounded geometry/demo or comparison."
+        }
+      },
+      {
+        "profile": "research-minimal",
+        "name": "Research Minimal",
+        "score": 0.123,
+        "raw_score": 3.7,
+        "why": [
+          "matches block types: table",
+          "matches text hints: research"
+        ],
+        "risk": [
+          "can feel cold for reflective course writing",
+          "avoid large decorative hero"
+        ],
+        "signature_elements": [
+          "minimal title band",
+          "research rail",
+          "near-monochrome palette",
+          "left-rule theorem blocks",
+          "numbered light formulas"
+        ],
+        "preview_recipe": {
+          "one_screen": "show title band, research rail, numbered formula, and a left-rule definition/theorem."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null
+}

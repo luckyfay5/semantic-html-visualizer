@@ -1,0 +1,30 @@
+{
+  "title": "Quarterly Operations Snapshot",
+  "subtitle": "A compact report example using metrics, tables, and checklists.",
+  "language": "en",
+  "source_type": "report",
+  "keywords": ["operations", "metrics", "quarterly report"],
+  "sections": [
+    {
+      "title": "Topline metrics",
+      "blocks": [
+        {"type": "metric", "items": [
+          {"value": "18%", "label": "Cycle-time reduction", "text": "Measured against the previous quarter."},
+          {"value": "42", "label": "Resolved blockers", "text": "Cross-functional blockers closed."},
+          {"value": "3", "label": "Open risks", "text": "Risks requiring leadership attention."}
+        ]},
+        {"type": "table", "headers": ["Area", "Status", "Note"], "rows": [["Support", "Stable", "Volume normalized after onboarding."], ["Data", "Watch", "Two pipelines need owner review."], ["Launch", "Green", "Readiness checklist complete."]]}
+      ]
+    },
+    {
+      "title": "Next actions",
+      "blocks": [
+        {"type": "checklist", "title": "Action checklist", "items": [
+          {"text": "Confirm owner for data pipeline review."},
+          {"text": "Publish launch retrospective."},
+          {"text": "Schedule support playbook refresh."}
+        ]}
+      ]
+    }
+  ]
+}

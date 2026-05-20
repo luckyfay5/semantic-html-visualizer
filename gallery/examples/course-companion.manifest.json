@@ -1,0 +1,60 @@
+{
+  "title": "新手摄影入门：光圈、快门与 ISO",
+  "subtitle": "一份伴学讲义，用老师引导、概念桥和反思问题讲清曝光三要素。",
+  "language": "zh-CN",
+  "source_type": "course-note",
+  "profile": "course-companion",
+  "keywords": [],
+  "sections": [
+    {
+      "title": "先理解它们在控制什么",
+      "blocks": [
+        {
+          "type": "teacher-quote",
+          "quote": "不要一开始就追求复杂参数，先理解它们分别控制什么，再通过练习培养直觉。",
+          "cite": "摄影入门伴学讲义"
+        },
+        {
+          "type": "concept-bridge",
+          "title": "概念桥",
+          "text": "光圈控制景深与进光量；快门控制动态与进光时间；ISO 控制感光度与噪点。三者共同决定画面曝光。"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "tag": "大光圈",
+              "title": "背景更虚化",
+              "text": "适合人像、静物和想突出主体的画面。"
+            },
+            {
+              "tag": "小光圈",
+              "title": "景深更深",
+              "text": "适合风景、建筑和需要整体清晰的场景。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "课堂反思",
+      "blocks": [
+        {
+          "type": "reflection-question",
+          "title": "想一想",
+          "text": "今天的内容中，哪个概念最容易理解？哪个概念还比较模糊？你会如何在生活中练习它？"
+        },
+        {
+          "type": "checklist",
+          "title": "练习建议",
+          "items": [
+            "拍三张不同光线下的照片",
+            "尝试手动模式",
+            "记录参数与成片效果",
+            "下次课前挑一张照片复盘"
+          ]
+        }
+      ]
+    }
+  ]
+}

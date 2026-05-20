@@ -1,0 +1,24 @@
+{
+  "title": "如何把一个概念讲清楚",
+  "subtitle": "课程伴学示例：从生活经验进入抽象概念。",
+  "language": "zh-CN",
+  "source_type": "course-note",
+  "keywords": ["课程", "概念解释", "学习反思"],
+  "sections": [
+    {
+      "title": "从熟悉的场景开始",
+      "blocks": [
+        {"type": "course-theme", "title": "本节目标", "text": "先建立直观，再进入定义，最后回到练习。"},
+        {"type": "life-example", "title": "生活例子", "text": "当我们解释一个陌生概念时，可以先找到学生已经熟悉的经验，再把经验中的关键关系抽象出来。"},
+        {"type": "teacher-quote", "text": "不要急着给定义，先让学生知道这个概念为什么需要被发明。", "cite": "课程讲义"}
+      ]
+    },
+    {
+      "title": "桥接与反思",
+      "blocks": [
+        {"type": "concept-bridge", "title": "概念桥接", "text": "生活经验 → 关键关系 → 精确定义 → 可迁移练习。"},
+        {"type": "reflection-question", "title": "思考一下", "text": "如果学生只能记住一个例子，而不能迁移到新情境，说明哪个环节还需要补充？"}
+      ]
+    }
+  ]
+}

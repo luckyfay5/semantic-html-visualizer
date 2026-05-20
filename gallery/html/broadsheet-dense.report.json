@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/examples/broadsheet-dense.manifest.json",
+  "chosen_profile": "broadsheet-dense",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/broadsheet-dense.html"
+  },
+  "features": {
+    "editable": false,
+    "deploy": "none"
+  },
+  "recommendation": {
+    "manifest_title": "家庭月度预算与支出复盘",
+    "source_type": "report",
+    "signals": {
+      "block_count": 10,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 1,
+      "visual_count": 1,
+      "report_count": 3,
+      "block_types": [
+        "checklist",
+        "key-points",
+        "metric",
+        "paragraph",
+        "table"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "research-atlas",
+        "name": "Research Atlas",
+        "score": 0.377,
+        "raw_score": 11.3,
+        "why": [
+          "matches block types: key-points, metric, table",
+          "matches text hints: 概览",
+          "research/report structure plus visuals"
+        ],
+        "risk": [
+          "needs enough structure to justify atlas treatment"
+        ],
+        "signature_elements": [
+          "research rail as concept index",
+          "notation table feeling",
+          "light atlas formula plate",
+          "structured section grid",
+          "reference/citation panels"
+        ],
+        "preview_recipe": {
+          "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+        }
+      },
+      {
+        "profile": "research-minimal",
+        "name": "Research Minimal",
+        "score": 0.23,
+        "raw_score": 6.9,
+        "why": [
+          "matches block types: key-points, metric, table"
+        ],
+        "risk": [
+          "can feel cold for reflective course writing",
+          "avoid large decorative hero"
+        ],
+        "signature_elements": [
+          "minimal title band",
+          "research rail",
+          "near-monochrome palette",
+          "left-rule theorem blocks",
+          "numbered light formulas"
+        ],
+        "preview_recipe": {
+          "one_screen": "show title band, research rail, numbered formula, and a left-rule definition/theorem."
+        }
+      },
+      {
+        "profile": "broadsheet-dense",
+        "name": "Broadsheet Dense",
+        "score": 0.23,
+        "raw_score": 6.9,
+        "why": [
+          "matches block types: key-points, metric, table"
+        ],
+        "risk": [
+          "can feel too severe for warm education pages"
+        ],
+        "signature_elements": [
+          "newspaper-like rules",
+          "ledger/table density",
+          "slate formula blocks",
+          "compact theorem listing",
+          "strong black rule system"
+        ],
+        "preview_recipe": {
+          "one_screen": "show compact masthead, dense formula ledger, strong rules, and table/compare/theorem map rhythm."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null,
+  "deploy": null
+}

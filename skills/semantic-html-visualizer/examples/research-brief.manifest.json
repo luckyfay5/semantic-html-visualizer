@@ -1,0 +1,26 @@
+{
+  "title": "A Minimal Note on Retrieval Quality",
+  "subtitle": "A source-grounded research brief with definitions, evidence, and open questions.",
+  "language": "en",
+  "source_type": "research-note",
+  "keywords": ["retrieval", "evaluation", "quality"],
+  "sections": [
+    {
+      "title": "Definition",
+      "blocks": [
+        {"type": "abstract", "text": "This brief separates retrieval quality into coverage, precision, and usefulness for downstream reasoning."},
+        {"type": "definition", "label": "Definition", "title": "Retrieval coverage", "text": "Coverage describes whether the retrieved set contains the evidence required to answer the user task."}
+      ]
+    },
+    {
+      "title": "Evidence structure",
+      "blocks": [
+        {"type": "compare", "items": [
+          {"tag": "Low", "title": "Keyword-only recall", "text": "The system retrieves adjacent terms but misses the claim-bearing passage."},
+          {"tag": "High", "title": "Claim-aware recall", "text": "The system retrieves passages that directly support the final answer."}
+        ]},
+        {"type": "citation-note", "title": "Review note", "text": "A human reviewer should inspect both retrieved coverage and final citation placement."}
+      ]
+    }
+  ]
+}

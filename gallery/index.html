@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic HTML Visualizer Gallery</title>
+<style>
+:root{--bg:#f5efe6;--ink:#1f1a14;--muted:#6f6255;--rule:#d8cbb8;--accent:#244763;--surface:#fffaf2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}header{padding:56px min(7vw,80px) 20px}h1{font-size:clamp(2.2rem,6vw,5rem);letter-spacing:-.05em;line-height:1;margin:0 0 14px}header p{max-width:820px;color:var(--muted);font-size:1.05rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;padding:26px min(7vw,80px) 70px}.card{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:14px;box-shadow:0 18px 40px rgba(31,26,20,.08)}img{width:100%;display:block;border-radius:12px;border:1px solid var(--rule);background:white}h2{margin:13px 0 4px;font-size:1.1rem}.card p{margin:.25rem 0;color:var(--muted)}.links a{color:var(--accent);font-weight:700;text-decoration:none}.links a:hover{text-decoration:underline}.tag{display:inline-block;margin-top:8px;padding:.22rem .55rem;border:1px solid var(--rule);border-radius:999px;color:var(--muted);font-size:.78rem}</style>
+</head>
+<body>
+<header>
+  <h1>Semantic HTML Visualizer Gallery</h1>
+  <p>Eleven built-in profiles rendered with generic, public-safe sample content. The screenshots below are profile thumbnails; each card links to a generated standalone HTML preview and the source manifest used to render it.</p>
+</header>
+<main class="grid">
+  <article class="card"><a href="html/editorial-warm.html"><img src="images/editorial-warm.png" alt="editorial-warm profile thumbnail"></a><h2>editorial-warm</h2><p>Warm long-form editorial default.</p><p class="links"><a href="html/editorial-warm.html">HTML</a> · <a href="examples/editorial-warm.manifest.json">manifest</a></p><span class="tag">article</span></article>
+  <article class="card"><a href="html/designed-editorial.html"><img src="images/designed-editorial.png" alt="designed-editorial profile thumbnail"></a><h2>designed-editorial</h2><p>More graphic essay layout and stronger memory points.</p><p class="links"><a href="html/designed-editorial.html">HTML</a> · <a href="examples/designed-editorial.manifest.json">manifest</a></p><span class="tag">visual essay</span></article>
+  <article class="card"><a href="html/research-minimal.html"><img src="images/research-minimal.png" alt="research-minimal profile thumbnail"></a><h2>research-minimal</h2><p>Quiet brief/report style with evidence hierarchy.</p><p class="links"><a href="html/research-minimal.html">HTML</a> · <a href="examples/research-minimal.manifest.json">manifest</a></p><span class="tag">research brief</span></article>
+  <article class="card"><a href="html/journal-classic.html"><img src="images/journal-classic.png" alt="journal-classic profile thumbnail"></a><h2>journal-classic</h2><p>Bookish journal grammar with double-rule framing.</p><p class="links"><a href="html/journal-classic.html">HTML</a> · <a href="examples/journal-classic.manifest.json">manifest</a></p><span class="tag">classic editorial</span></article>
+  <article class="card"><a href="html/notebook-margins.html"><img src="images/notebook-margins.png" alt="notebook-margins profile thumbnail"></a><h2>notebook-margins</h2><p>Notebook paper, margin notes, learning-record rhythm.</p><p class="links"><a href="html/notebook-margins.html">HTML</a> · <a href="examples/notebook-margins.manifest.json">manifest</a></p><span class="tag">study note</span></article>
+  <article class="card"><a href="html/problem-cards.html"><img src="images/problem-cards.png" alt="problem-cards profile thumbnail"></a><h2>problem-cards</h2><p>Dense task cards with strong borders and clear scanning.</p><p class="links"><a href="html/problem-cards.html">HTML</a> · <a href="examples/problem-cards.manifest.json">manifest</a></p><span class="tag">checklist</span></article>
+  <article class="card"><a href="html/blackboard-studio.html"><img src="images/blackboard-studio.png" alt="blackboard-studio profile thumbnail"></a><h2>blackboard-studio</h2><p>Chalkboard classroom grammar for guided lessons.</p><p class="links"><a href="html/blackboard-studio.html">HTML</a> · <a href="examples/blackboard-studio.manifest.json">manifest</a></p><span class="tag">lesson</span></article>
+  <article class="card"><a href="html/research-atlas.html"><img src="images/research-atlas.png" alt="research-atlas profile thumbnail"></a><h2>research-atlas</h2><p>Index rail, reference system, maps and structured tables.</p><p class="links"><a href="html/research-atlas.html">HTML</a> · <a href="examples/research-atlas.manifest.json">manifest</a></p><span class="tag">atlas</span></article>
+  <article class="card"><a href="html/broadsheet-dense.html"><img src="images/broadsheet-dense.png" alt="broadsheet-dense profile thumbnail"></a><h2>broadsheet-dense</h2><p>Newspaper/ledger feeling for high-density reports.</p><p class="links"><a href="html/broadsheet-dense.html">HTML</a> · <a href="examples/broadsheet-dense.manifest.json">manifest</a></p><span class="tag">report</span></article>
+  <article class="card"><a href="html/course-companion.html"><img src="images/course-companion.png" alt="course-companion profile thumbnail"></a><h2>course-companion</h2><p>Teacher guidance, concept bridges, reflection rhythm.</p><p class="links"><a href="html/course-companion.html">HTML</a> · <a href="examples/course-companion.manifest.json">manifest</a></p><span class="tag">course note</span></article>
+  <article class="card"><a href="html/transcript-companion.html"><img src="images/transcript-companion.png" alt="transcript-companion profile thumbnail"></a><h2>transcript-companion</h2><p>Long transcripts, meetings, speaker-group notes, layered companion pages.</p><p class="links"><a href="html/transcript-companion.html">HTML</a> · <a href="examples/transcript-companion.manifest.json">manifest</a></p><span class="tag">transcript</span></article>
+</main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/examples/transcript-companion.manifest.json",
+  "chosen_profile": "transcript-companion",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/transcript-companion.html"
+  },
+  "features": {
+    "editable": false,
+    "deploy": "none"
+  },
+  "recommendation": {
+    "manifest_title": "产品评审会：从用户反馈到改版路线",
+    "source_type": "meeting-notes",
+    "signals": {
+      "block_count": 12,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 1,
+      "visual_count": 1,
+      "report_count": 1,
+      "block_types": [
+        "checklist",
+        "compare",
+        "key-points",
+        "paragraph",
+        "speaker-stream"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "research-atlas",
+        "name": "Research Atlas",
+        "score": 0.253,
+        "raw_score": 7.6,
+        "why": [
+          "matches block types: compare, key-points",
+          "research/report structure plus visuals"
+        ],
+        "risk": [
+          "needs enough structure to justify atlas treatment"
+        ],
+        "signature_elements": [
+          "research rail as concept index",
+          "notation table feeling",
+          "light atlas formula plate",
+          "structured section grid",
+          "reference/citation panels"
+        ],
+        "preview_recipe": {
+          "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+        }
+      },
+      {
+        "profile": "editorial-warm",
+        "name": "Editorial Warm",
+        "score": 0.23,
+        "raw_score": 6.9,
+        "why": [
+          "matches block types: compare, key-points, paragraph"
+        ],
+        "risk": [
+          "avoid turning ordinary paragraphs into cards",
+          "use high-contrast feature panels sparingly"
+        ],
+        "signature_elements": [
+          "publication masthead line",
+          "short navy identity bar",
+          "rare dark formula stage with fine frame",
+          "section number plus hairline rule",
+          "open long-form prose rhythm"
+        ],
+        "preview_recipe": {
+          "one_screen": "show a short masthead, section rule, one dark formula stage, and one refined theorem/highlight note."
+        }
+      },
+      {
+        "profile": "problem-cards",
+        "name": "Problem Cards",
+        "score": 0.177,
+        "raw_score": 5.3,
+        "why": [
+          "matches block types: checklist",
+          "problem/hint/solution structure present"
+        ],
+        "risk": [
+          "not ideal for prose-first essays"
+        ],
+        "signature_elements": [
+          "compact problem header",
+          "hard blue borders",
+          "small radius cards",
+          "hint/solution grid",
+          "higher information density"
+        ],
+        "preview_recipe": {
+          "one_screen": "show problem statement, conditions/goal rows, hard formula box, and hint/solution blocks."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": {
+    "path": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/transcript-companion.html",
+    "bytes": 39247,
+    "h1_count": 1,
+    "feature_count": 3,
+    "horizontal_toc": true,
+    "profile": "transcript-companion",
+    "content_policy": "summarizable",
+    "source_type": "meeting-notes",
+    "extensions": "core",
+    "mathjax": false,
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "qa": {
+    "path": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/transcript-companion.html",
+    "basic": {
+      "path": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/transcript-companion.html",
+      "bytes": 39247,
+      "h1_count": 1,
+      "feature_count": 3,
+      "horizontal_toc": true,
+      "profile": "transcript-companion",
+      "content_policy": "summarizable",
+      "source_type": "meeting-notes",
+      "extensions": "core",
+      "mathjax": false,
+      "errors": [],
+      "warnings": [],
+      "ok": true
+    },
+    "info": {
+      "image_count": 0,
+      "source_count": 0,
+      "generated_visual_count": 0,
+      "has_inline_assets": false
+    },
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "deploy": null
+}

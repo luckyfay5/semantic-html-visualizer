@@ -1,0 +1,5 @@
+interface:
+  display_name: Semantic HTML Visualizer
+  short_description: Convert source-grounded content into polished standalone HTML with semantic components, visual profiles, previews, and QA checks.
+  icon: "◧"
+  brand_color: "#223552"

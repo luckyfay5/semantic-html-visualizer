@@ -1,0 +1,1857 @@
+{
+  "version": 10,
+  "purpose": "generic semantic html visual profile registry for source-grounded content, profile previews, semantic components, transcript companions, reports, and optional math-extension pages",
+  "aliases": {
+    "decorative-editorial": "designed-editorial",
+    "research-atlas-minimal": "research-minimal",
+    "math-editorial": "editorial-warm",
+    "theorem-journal": "journal-classic",
+    "olympiad-cards": "problem-cards",
+    "algebra-broadsheet": "broadsheet-dense",
+    "course-companion-editorial": "course-companion",
+    "voice-transcript": "transcript-companion",
+    "meeting-companion": "transcript-companion",
+    "asr-companion": "transcript-companion",
+    "lecture-transcript": "transcript-companion",
+    "transcript": "transcript-companion"
+  },
+  "profiles": [
+    {
+      "id": "editorial-warm",
+      "slug": "editorial-warm",
+      "aliases": [
+        "math-editorial"
+      ],
+      "name": "Editorial Warm",
+      "mood": [
+        "editorial",
+        "warm",
+        "scholarly",
+        "restrained",
+        "human"
+      ],
+      "archetypes": [
+        "narrative article",
+        "concept explainer",
+        "course note",
+        "newsletter",
+        "technical explainer",
+        "math article"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "default scholarly editorial: warm paper, short publication masthead, navy/coral identity, open prose rhythm, rare dark formula stage, refined theorem cards",
+      "layout": {
+        "skeleton": "publication-masthead-horizontal-toc-centered-article",
+        "toc": "horizontal-refined-publication",
+        "hero": "short-publication",
+        "article_width": "790px",
+        "content_width": "940px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2.1rem,5vw,3.6rem)",
+          "h2": "clamp(1.4rem,3vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.9,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#f6efe4",
+        "surface": "#fffaf1",
+        "surface_alt": "#ede4d2",
+        "ink": "#1e1810",
+        "muted": "#736957",
+        "rule": "#ccb99a",
+        "accent": "#cf4f37",
+        "accent_strong": "#13243a",
+        "accent_soft": "#f7ddd6",
+        "formula_bg": "#132337",
+        "formula_ink": "#f8efe2",
+        "formula_accent": "#e16a4e",
+        "theorem_bg": "#fff7e8",
+        "proof_rule": "#cf4f37",
+        "highlight_bg": "#f8e4dc",
+        "decor": "#d9a08f",
+        "feature_bg": "#132337",
+        "feature_ink": "#f8efe2",
+        "feature_accent": "#e16a4e",
+        "semantic_bg": "#fff7e8",
+        "detail_rule": "#cf4f37"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "rare-dark-stage-1-2",
+        "semantic_boxes": "source-triggered-only",
+        "decorations": "content-relevant-only",
+        "shadow": "minimal-publication"
+      },
+      "decorations": {
+        "allowed": [
+          "circle",
+          "arc",
+          "angle",
+          "axis",
+          "projection",
+          "geometric-line-art"
+        ],
+        "avoid": [
+          "feather",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob"
+        ]
+      },
+      "best_for": [
+        "narrative math writing",
+        "educational articles",
+        "mixed prose and formula pages"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "very dense formula sheets"
+      ],
+      "occasion": [
+        "default math article",
+        "educational long read",
+        "landing showcase",
+        "lecture recap",
+        "concept explainer"
+      ],
+      "tone": [
+        "balanced",
+        "scholarly",
+        "warm",
+        "publication-like",
+        "default"
+      ],
+      "signature_elements": [
+        "publication masthead line",
+        "short navy identity bar",
+        "rare dark formula stage with fine frame",
+        "section number plus hairline rule",
+        "open long-form prose rhythm"
+      ],
+      "component_grammar": {
+        "hero": "Short publication masthead; display profile label, issue-like metadata, and title without becoming a landing page.",
+        "toc": "Horizontal refined contents line with small editorial markers; keep reading flow open.",
+        "formula": "Key formulas use a dark navy stage with subtle ruled/grid texture; ordinary equations stay calm.",
+        "semantic_blocks": "Theorem/highlight blocks are refined editorial notes with restrained border, not generic UI cards.",
+        "decoration": "Rare arcs, angles, axes, or construction lines only when source-grounded; decoration stays secondary.",
+        "anti_pattern": "Do not make it the most stylish profile; it should be the reliable mature default.",
+        "generic_use": "Default long-form editorial rhythm for essays, explainers, newsletters, and mixed prose/media pages.",
+        "feature": "Rare high-contrast feature stage for key formula, quotation, metric, or source-grounded insight."
+      },
+      "risk_notes": [
+        "avoid turning ordinary paragraphs into cards",
+        "use high-contrast feature panels sparingly"
+      ],
+      "preview_recipe": {
+        "one_screen": "show a short masthead, section rule, one dark formula stage, and one refined theorem/highlight note."
+      },
+      "visual_grammar": {
+        "formula": "dark editorial stage",
+        "theorem": "soft framed note",
+        "border": "hairline publication rules",
+        "radius": "medium",
+        "density": "medium",
+        "hero": "short publication masthead",
+        "rhythm": "open article",
+        "feature": "dark editorial stage",
+        "semantic_block": "soft framed note"
+      }
+    },
+    {
+      "id": "designed-editorial",
+      "slug": "designed-editorial",
+      "aliases": [
+        "decorative-editorial"
+      ],
+      "name": "Designed Editorial",
+      "mood": [
+        "designed",
+        "decorative",
+        "warm",
+        "high-contrast",
+        "refined"
+      ],
+      "archetypes": [
+        "visual article",
+        "feature explainer",
+        "media-rich essay",
+        "geometry explainer",
+        "concept story"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "designed geometric editorial: warm paper, short navy head, restored numbered horizontal contents, stronger content-grounded line art, visible visual memory",
+      "layout": {
+        "skeleton": "short-navy-head-horizontal-contents-open-article",
+        "toc": "horizontal-designed-restored",
+        "hero": "short-designed",
+        "article_width": "820px",
+        "content_width": "1000px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Cormorant Garamond', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2rem,4.6vw,3.5rem)",
+          "h2": "clamp(1.38rem,2.8vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.88,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#f7efe2",
+        "surface": "#fffaf0",
+        "surface_alt": "#efe0c6",
+        "ink": "#17213a",
+        "muted": "#706550",
+        "rule": "#d3bb91",
+        "accent": "#bc8530",
+        "accent_strong": "#071c35",
+        "accent_soft": "#f5e6c8",
+        "formula_bg": "#24364d",
+        "formula_ink": "#f4ead7",
+        "formula_accent": "#d1aa5f",
+        "theorem_bg": "#fff3d8",
+        "proof_rule": "#bc8530",
+        "highlight_bg": "#f7e8c7",
+        "decor": "#caa862",
+        "feature_bg": "#24364d",
+        "feature_ink": "#f4ead7",
+        "feature_accent": "#d1aa5f",
+        "semantic_bg": "#fff3d8",
+        "detail_rule": "#bc8530"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "formula_bg/highlight_bg",
+        "contrast": "accent_strong",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "1-3-designed",
+        "semantic_boxes": "source-triggered-only",
+        "decorations": "content-relevant-geometry",
+        "shadow": "low"
+      },
+      "decorations": {
+        "allowed": [
+          "axis",
+          "angle",
+          "arc",
+          "projection",
+          "circle-construction",
+          "curve-grid",
+          "matrix-grid"
+        ],
+        "avoid": [
+          "feather",
+          "ink-bottle",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob",
+          "gold-particle-storm"
+        ]
+      },
+      "best_for": [
+        "math pages needing stronger visual memory",
+        "geometry explainers"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "minimal research notes"
+      ],
+      "occasion": [
+        "visual math article",
+        "geometry explainer",
+        "course feature",
+        "formula-rich story"
+      ],
+      "tone": [
+        "designed",
+        "geometric",
+        "refined",
+        "warm",
+        "memorable"
+      ],
+      "signature_elements": [
+        "numbered horizontal contents markers",
+        "content-grounded geometry line art",
+        "short designed navy head",
+        "stronger formula highlight",
+        "warm editorial body"
+      ],
+      "component_grammar": {
+        "hero": "Short left-aligned designed head; never center it as a landing page.",
+        "toc": "Restored horizontal contents module with numbered markers and designed separators.",
+        "formula": "Formula panels may be more graphic than Scheme 1, but must be source-triggered.",
+        "semantic_blocks": "Prefer compare, key-points, and demo blocks for visual geometry or contrasts in the source.",
+        "decoration": "Allow arcs, axes, projections, curve grids, and matrix grids only when content-grounded.",
+        "anti_pattern": "No left linear sidebar, centered hero title, glitter, random blobs, or unrelated ornaments.",
+        "generic_use": "Use for visual essays, narrative reports, geometry/explainer articles, and content needing stronger visual memory.",
+        "feature": "Designed contrast panels and source-grounded visual line art; avoid generic decorative props."
+      },
+      "risk_notes": [
+        "do not add unrelated decorative props",
+        "avoid small low-contrast accent text"
+      ],
+      "preview_recipe": {
+        "one_screen": "show numbered horizontal toc, a formula plate, and one source-grounded geometry/demo or comparison."
+      },
+      "visual_grammar": {
+        "formula": "designed dark slate plate",
+        "theorem": "warm geometry note",
+        "border": "numbered marker rules",
+        "radius": "medium-small",
+        "density": "medium",
+        "hero": "short designed head",
+        "rhythm": "visual editorial",
+        "feature": "designed dark slate plate",
+        "semantic_block": "warm geometry note"
+      }
+    },
+    {
+      "id": "research-minimal",
+      "slug": "research-minimal",
+      "name": "Research Minimal",
+      "mood": [
+        "precise",
+        "clean",
+        "scholarly",
+        "technical",
+        "quiet"
+      ],
+      "archetypes": [
+        "research note",
+        "technical survey",
+        "paper explainer",
+        "advanced notes",
+        "formal argument"
+      ],
+      "formality": "high",
+      "density": "medium-high",
+      "scheme": "academic minimal: near-monochrome off-white/slate page, thin rules, research rail, numbered formulas, left-rule theorem blocks, no dashboard accents",
+      "layout": {
+        "skeleton": "research-rail-paper-note",
+        "toc": "sidebar-plus-compact-horizontal",
+        "hero": "minimal-title-band",
+        "article_width": "770px",
+        "content_width": "1120px",
+        "sidebar": "research-rail"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=STIX+Two+Text:wght@400;500;700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');",
+        "display": "'Libre Franklin', 'Noto Sans SC', system-ui, sans-serif",
+        "heading": "'Libre Franklin', 'Noto Sans SC', system-ui, sans-serif",
+        "body": "'STIX Two Text', 'Noto Serif SC', Georgia, serif",
+        "sans": "'Libre Franklin', 'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2rem,4.2vw,3.45rem)",
+          "h2": "clamp(1.35rem,2.6vw,1.9rem)",
+          "body": "1rem",
+          "caption": ".84rem"
+        },
+        "line_height": {
+          "body": 1.85,
+          "dense": 1.58,
+          "caption": 1.5
+        }
+      },
+      "palette": {
+        "bg": "#f8f9f8",
+        "surface": "#ffffff",
+        "surface_alt": "#f1f3f4",
+        "ink": "#151a1f",
+        "muted": "#5f6770",
+        "rule": "#cdd2d6",
+        "accent": "#46515d",
+        "accent_strong": "#18212b",
+        "accent_soft": "#eef1f3",
+        "formula_bg": "#e8ecef",
+        "formula_ink": "#121820",
+        "formula_accent": "#404b56",
+        "theorem_bg": "#fbfcfc",
+        "proof_rule": "#1b2733",
+        "highlight_bg": "#f1f3f4",
+        "decor": "#9ea7af",
+        "feature_bg": "#e8ecef",
+        "feature_ink": "#121820",
+        "feature_accent": "#404b56",
+        "semantic_bg": "#fbfcfc",
+        "detail_rule": "#1b2733"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "theorem_bg/highlight_bg",
+        "contrast": "accent/accent_strong",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "light-numbered",
+        "semantic_boxes": "source-triggered-only",
+        "decorations": "technical-only",
+        "shadow": "none"
+      },
+      "decorations": {
+        "allowed": [
+          "grid",
+          "axis",
+          "dependency-map",
+          "notation-map",
+          "figure-index",
+          "thin-rule"
+        ],
+        "avoid": [
+          "ornament",
+          "gold-frame",
+          "large-hero",
+          "decorative-prop",
+          "sparkle"
+        ]
+      },
+      "best_for": [
+        "rigorous proofs",
+        "research notes",
+        "paper summaries",
+        "notation-heavy pages"
+      ],
+      "avoid_for": [
+        "playful introductory decks",
+        "brand-heavy editorial pages"
+      ],
+      "occasion": [
+        "research note",
+        "paper explainer",
+        "proof exposition",
+        "technical survey",
+        "advanced notes"
+      ],
+      "tone": [
+        "academic",
+        "quiet",
+        "precise",
+        "cold",
+        "typography-led"
+      ],
+      "signature_elements": [
+        "minimal title band",
+        "research rail",
+        "near-monochrome palette",
+        "left-rule theorem blocks",
+        "numbered light formulas"
+      ],
+      "component_grammar": {
+        "hero": "Minimal paper title band with metadata; no large hero or brand color field.",
+        "toc": "Compact horizontal toc plus research rail when the source is long or technical.",
+        "formula": "Light numbered displays with thin borders; avoid theatrical dark stages.",
+        "semantic_blocks": "Definitions, theorems, lemmas, propositions, proofs, and remarks use left-rule academic notes.",
+        "decoration": "Almost none; only thin rules, grids, axes, dependency maps, or notation maps when necessary.",
+        "anti_pattern": "No SaaS cards, teal dashboard accents, large shadows, playful visuals, or decorative hero.",
+        "generic_use": "Use for technical notes, research briefs, paper explainers, system memos, and high-credibility text-heavy content."
+      },
+      "risk_notes": [
+        "can feel cold for reflective course writing",
+        "avoid large decorative hero"
+      ],
+      "preview_recipe": {
+        "one_screen": "show title band, research rail, numbered formula, and a left-rule definition/theorem."
+      },
+      "aliases": [],
+      "visual_grammar": {
+        "formula": "light numbered display",
+        "theorem": "left-rule academic note",
+        "border": "hairline gray",
+        "radius": "tiny",
+        "density": "medium-high",
+        "hero": "minimal title band",
+        "rhythm": "paper explainer",
+        "feature": "light numbered display",
+        "semantic_block": "left-rule academic note"
+      }
+    },
+    {
+      "id": "journal-classic",
+      "slug": "journal-classic",
+      "aliases": [
+        "theorem-journal"
+      ],
+      "name": "Journal Classic",
+      "mood": [
+        "classic",
+        "formal",
+        "bookish",
+        "scholarly"
+      ],
+      "archetypes": [
+        "formal exposition",
+        "theorem article",
+        "technical essay",
+        "textbook section"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "manuscript theorem journal: warm parchment, espresso formula plates, calmer burgundy accent, serif rules, framed theorem/proof cadence",
+      "layout": {
+        "skeleton": "journal-masthead-horizontal-toc-centered-article",
+        "toc": "horizontal-journal",
+        "hero": "short-journal",
+        "article_width": "790px",
+        "content_width": "940px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2.1rem,5vw,3.6rem)",
+          "h2": "clamp(1.4rem,3vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.9,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#f3eadc",
+        "surface": "#fff8ec",
+        "surface_alt": "#ead8bd",
+        "ink": "#21140c",
+        "muted": "#6d5138",
+        "rule": "#bfa681",
+        "accent": "#7b3329",
+        "accent_strong": "#3a2014",
+        "accent_soft": "#ead1c5",
+        "formula_bg": "#332116",
+        "formula_ink": "#f6ebda",
+        "formula_accent": "#b98258",
+        "theorem_bg": "#fff2df",
+        "proof_rule": "#7b3329",
+        "highlight_bg": "#f1dccd",
+        "decor": "#b98258",
+        "feature_bg": "#332116",
+        "feature_ink": "#f6ebda",
+        "feature_accent": "#b98258",
+        "semantic_bg": "#fff2df",
+        "detail_rule": "#7b3329"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "manuscript-framed-sparse",
+        "semantic_boxes": "theorem-proof-dominant",
+        "decorations": "minimal-classical-only",
+        "shadow": "none-or-inset"
+      },
+      "decorations": {
+        "allowed": [
+          "circle",
+          "arc",
+          "angle",
+          "axis",
+          "projection",
+          "geometric-line-art"
+        ],
+        "avoid": [
+          "feather",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob"
+        ]
+      },
+      "best_for": [
+        "narrative math writing",
+        "educational articles",
+        "mixed prose and formula pages"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "very dense formula sheets"
+      ],
+      "occasion": [
+        "theorem exposition",
+        "proof notebook",
+        "formal lecture note",
+        "textbook-like article",
+        "journal-style essay"
+      ],
+      "tone": [
+        "manuscript",
+        "classical",
+        "scholarly",
+        "formal",
+        "bookish"
+      ],
+      "signature_elements": [
+        "espresso formula plate",
+        "double-line theorem frame",
+        "serif manuscript rules",
+        "warm parchment surface",
+        "proof cadence"
+      ],
+      "component_grammar": {
+        "hero": "Scholarly journal masthead, closer to a table-of-contents page than a marketing cover.",
+        "toc": "Horizontal journal rule with section names and restrained small caps.",
+        "formula": "Important formulas sit in espresso plates with manuscript/double-line framing; avoid pure black.",
+        "semantic_blocks": "Definitions, propositions, quotes, notes, theorem/proof blocks, and citation notes use manuscript-style frames.",
+        "decoration": "Only classical rules, subtle ornaments, or source-grounded geometry; never playful props.",
+        "anti_pattern": "No modern SaaS cards, bright food-like accent, or heavy black panels that create burnt feeling.",
+        "generic_use": "Use for formal essays, manuscript-like notes, literary research notes, theorem-heavy pieces, and archival writing."
+      },
+      "risk_notes": [
+        "too formal for friendly onboarding content"
+      ],
+      "preview_recipe": {
+        "one_screen": "show journal masthead, formula plate, framed theorem, and proof detail rhythm."
+      },
+      "visual_grammar": {
+        "formula": "espresso manuscript plate",
+        "theorem": "double framed theorem",
+        "border": "serif manuscript line",
+        "radius": "small",
+        "density": "medium",
+        "hero": "journal masthead",
+        "rhythm": "theorem/proof cadence",
+        "feature": "espresso manuscript plate",
+        "semantic_block": "double framed theorem"
+      }
+    },
+    {
+      "id": "notebook-margins",
+      "slug": "notebook-margins",
+      "aliases": [],
+      "name": "Notebook Margins",
+      "mood": [
+        "notebook",
+        "student-friendly",
+        "worked",
+        "gentle"
+      ],
+      "archetypes": [
+        "study note",
+        "worked example",
+        "learning journal",
+        "worksheet commentary"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "real notebook grammar: paper page, muted green-gray accent, visible margin rule, dashed note marks, dark worked-formula strip, handwritten-feel side notes",
+      "layout": {
+        "skeleton": "notebook-page-horizontal-toc-centered-article",
+        "toc": "horizontal-notebook",
+        "hero": "short-notebook",
+        "article_width": "820px",
+        "content_width": "980px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2.1rem,5vw,3.6rem)",
+          "h2": "clamp(1.4rem,3vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.9,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#eee9db",
+        "surface": "#fbf7ea",
+        "surface_alt": "#efe8d6",
+        "ink": "#202820",
+        "muted": "#617064",
+        "rule": "#cfc6ad",
+        "accent": "#5f7560",
+        "accent_strong": "#243225",
+        "accent_soft": "#e0e9dc",
+        "formula_bg": "#111716",
+        "formula_ink": "#f4f0df",
+        "formula_accent": "#8aa078",
+        "theorem_bg": "#f8f3e4",
+        "proof_rule": "#5f7560",
+        "highlight_bg": "#ecf0df",
+        "decor": "#8b9d80",
+        "feature_bg": "#111716",
+        "feature_ink": "#f4f0df",
+        "feature_accent": "#8aa078",
+        "semantic_bg": "#f8f3e4",
+        "detail_rule": "#5f7560"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "dark-worked-note-anchor",
+        "semantic_boxes": "worked-example-and-note-triggered",
+        "decorations": "notebook-marks-source-grounded",
+        "shadow": "paper-depth-low"
+      },
+      "decorations": {
+        "allowed": [
+          "circle",
+          "arc",
+          "angle",
+          "axis",
+          "projection",
+          "geometric-line-art"
+        ],
+        "avoid": [
+          "feather",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob"
+        ]
+      },
+      "best_for": [
+        "narrative math writing",
+        "educational articles",
+        "mixed prose and formula pages"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "very dense formula sheets"
+      ],
+      "occasion": [
+        "student notes",
+        "worked example",
+        "study handout",
+        "course note",
+        "learning journal"
+      ],
+      "tone": [
+        "notebook",
+        "student-friendly",
+        "paper",
+        "annotated",
+        "calm"
+      ],
+      "signature_elements": [
+        "visible notebook margin rule",
+        "paper ruling and page edge",
+        "dashed annotation boxes",
+        "dark worked-formula strip",
+        "side-note feeling"
+      ],
+      "component_grammar": {
+        "hero": "Low notebook header with date/source feeling; avoid app-like sidebar chrome.",
+        "toc": "Light notebook tab row, not a productivity-app navigation panel.",
+        "formula": "Key formulas become dark worked-note anchors on ruled paper; ordinary equations remain compact.",
+        "semantic_blocks": "Examples, hints, solution details, key-points, and concept bridges become annotated notes with dashed or ruled borders.",
+        "decoration": "Use paper lines, margin rules, punched-hole cues, axes, and sketches only when source-grounded.",
+        "anti_pattern": "Too much green app UI, Notion-like dashboard surfaces, or decorative sticky-note clutter.",
+        "generic_use": "Use for annotated notes, worked examples, field notes, learning journals, and margin-commentary pieces."
+      },
+      "risk_notes": [
+        "avoid if content needs high institutional seriousness"
+      ],
+      "preview_recipe": {
+        "one_screen": "show page margin rule, dark formula strip, dashed note block, and a worked-example/solution rhythm."
+      },
+      "visual_grammar": {
+        "formula": "dark worked-note strip",
+        "theorem": "dashed/ruled annotation",
+        "border": "margin rule plus dashed notes",
+        "radius": "medium",
+        "density": "loose-medium",
+        "hero": "low notebook header",
+        "rhythm": "annotated note page",
+        "feature": "dark worked-note strip",
+        "semantic_block": "dashed/ruled annotation"
+      }
+    },
+    {
+      "id": "problem-cards",
+      "slug": "problem-cards",
+      "aliases": [
+        "olympiad-cards"
+      ],
+      "name": "Problem Cards",
+      "mood": [
+        "problem set",
+        "card-based",
+        "crisp",
+        "organized"
+      ],
+      "archetypes": [
+        "problem set",
+        "worksheet",
+        "exercise sheet",
+        "contest solution",
+        "faq"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "contest/problem-system: cool blue paper, compact problem cards, hard formula boxes, strong borders, small radius, high information density",
+      "layout": {
+        "skeleton": "contest-card-system-horizontal-toc",
+        "toc": "horizontal-compact-contest",
+        "hero": "compact-contest",
+        "article_width": "860px",
+        "content_width": "980px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2.1rem,5vw,3.6rem)",
+          "h2": "clamp(1.4rem,3vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.9,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#f2f5fb",
+        "surface": "#ffffff",
+        "surface_alt": "#eaf0fb",
+        "ink": "#15213a",
+        "muted": "#415674",
+        "rule": "#9fb7df",
+        "accent": "#1f5f9f",
+        "accent_strong": "#123055",
+        "accent_soft": "#dce9f7",
+        "formula_bg": "#102846",
+        "formula_ink": "#eef5ff",
+        "formula_accent": "#6ea4dc",
+        "theorem_bg": "#f5f9ff",
+        "proof_rule": "#1f5f9f",
+        "highlight_bg": "#e6f0fb",
+        "decor": "#6ea4dc",
+        "feature_bg": "#102846",
+        "feature_ink": "#eef5ff",
+        "feature_accent": "#6ea4dc",
+        "semantic_bg": "#f5f9ff",
+        "detail_rule": "#1f5f9f"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "problem-context-only",
+        "formula_panels": "hard-boxes-in-problem-flow",
+        "semantic_boxes": "problem-hint-solution-primary",
+        "decorations": "diagram-only-when-needed",
+        "shadow": "none"
+      },
+      "decorations": {
+        "allowed": [
+          "circle",
+          "arc",
+          "angle",
+          "axis",
+          "projection",
+          "geometric-line-art"
+        ],
+        "avoid": [
+          "feather",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob"
+        ]
+      },
+      "best_for": [
+        "narrative math writing",
+        "educational articles",
+        "mixed prose and formula pages"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "very dense formula sheets"
+      ],
+      "occasion": [
+        "contest problem set",
+        "olympiad solution",
+        "worksheet",
+        "problem bank",
+        "answer sheet"
+      ],
+      "tone": [
+        "precise",
+        "systematic",
+        "contest",
+        "compact",
+        "clear"
+      ],
+      "signature_elements": [
+        "compact problem header",
+        "hard blue borders",
+        "small radius cards",
+        "hint/solution grid",
+        "higher information density"
+      ],
+      "component_grammar": {
+        "hero": "Compact contest header with problem-set metadata; no literary article opening.",
+        "toc": "Compact horizontal problem-group tabs with strong rules.",
+        "formula": "Formulas sit in hard bordered boxes inside problem/solution flow, with less rounded UI softness.",
+        "semantic_blocks": "Problem, task, checklist, hint, solution, metric, and step blocks are allowed to be compact cards.",
+        "decoration": "Use diagrams only when a problem requires them and keep them literal.",
+        "anti_pattern": "Do not use warm essay rhythm or oversized hero for dense problem sheets.",
+        "generic_use": "Use for task sets, worksheets, checklists, QA/test plans, problem banks, and procedural guides."
+      },
+      "risk_notes": [
+        "not ideal for prose-first essays"
+      ],
+      "preview_recipe": {
+        "one_screen": "show problem statement, conditions/goal rows, hard formula box, and hint/solution blocks."
+      },
+      "visual_grammar": {
+        "formula": "hard contest box",
+        "theorem": "compact inline problem note",
+        "border": "strong blue rule",
+        "radius": "small",
+        "density": "high",
+        "hero": "contest header",
+        "rhythm": "problem/hint/solution grid",
+        "feature": "hard contest box",
+        "semantic_block": "compact inline problem note"
+      }
+    },
+    {
+      "id": "blackboard-studio",
+      "slug": "blackboard-studio",
+      "aliases": [],
+      "name": "Blackboard Studio",
+      "mood": [
+        "blackboard",
+        "classroom",
+        "chalk",
+        "storytelling"
+      ],
+      "archetypes": [
+        "short lesson",
+        "classroom explainer",
+        "lecture vignette",
+        "chalk talk"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "chalkboard classroom: desaturated deep green-black, chalk white, dusty yellow accent, chalk-stroke borders, teacher prompts, low brightness material texture",
+      "layout": {
+        "skeleton": "chalkboard-classroom-horizontal-toc",
+        "toc": "horizontal-chalk-tabs",
+        "hero": "short-chalkboard",
+        "article_width": "820px",
+        "content_width": "960px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2.1rem,5vw,3.6rem)",
+          "h2": "clamp(1.4rem,3vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.9,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#18251f",
+        "surface": "#22362e",
+        "surface_alt": "#2b4036",
+        "ink": "#f1ecd7",
+        "muted": "#c8c6ae",
+        "rule": "#50665a",
+        "accent": "#d5bd62",
+        "accent_strong": "#f1ecd7",
+        "accent_soft": "#31483c",
+        "formula_bg": "#101a16",
+        "formula_ink": "#f5f0dc",
+        "formula_accent": "#d5bd62",
+        "theorem_bg": "#263b32",
+        "proof_rule": "#d5bd62",
+        "highlight_bg": "#2e4539",
+        "decor": "#c9b96d",
+        "feature_bg": "#101a16",
+        "feature_ink": "#f5f0dc",
+        "feature_accent": "#d5bd62",
+        "semantic_bg": "#263b32",
+        "detail_rule": "#d5bd62"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "chalk-board-blocks",
+        "semantic_boxes": "teacher-prompt-triggered",
+        "decorations": "chalk-line-source-grounded",
+        "shadow": "chalk-depth"
+      },
+      "decorations": {
+        "allowed": [
+          "circle",
+          "arc",
+          "angle",
+          "axis",
+          "projection",
+          "geometric-line-art"
+        ],
+        "avoid": [
+          "feather",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob"
+        ]
+      },
+      "best_for": [
+        "narrative math writing",
+        "educational articles",
+        "mixed prose and formula pages"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "very dense formula sheets"
+      ],
+      "occasion": [
+        "classroom explanation",
+        "short lecture story",
+        "teacher-guided blackboard note",
+        "visual demo"
+      ],
+      "tone": [
+        "classroom",
+        "chalk",
+        "material",
+        "warm-dark",
+        "teaching"
+      ],
+      "signature_elements": [
+        "chalk formula board",
+        "dusty yellow teacher prompt",
+        "chalk-stroke borders",
+        "low-brightness blackboard texture",
+        "classroom thinking questions"
+      ],
+      "component_grammar": {
+        "hero": "Short chalkboard title; reduce brightness and avoid neon/dashboard chrome.",
+        "toc": "Simple chalk-tab navigation with muted rules.",
+        "formula": "Formulas appear as chalk-written board blocks with dusty strokes, not neon panels.",
+        "semantic_blocks": "Teacher quote, life-example, concept bridge, reflection question, and short demos become classroom annotations.",
+        "decoration": "Use chalk arcs, axes, diagrams, and underlines only when source-grounded.",
+        "anti_pattern": "No crypto dashboard neon, no turquoise glow, no pale theorem cards with inherited light text.",
+        "generic_use": "Use for short classroom stories, teaching scripts, explainer walkthroughs, and board-like diagrams."
+      },
+      "risk_notes": [
+        "check contrast on light semantic cards",
+        "avoid long text blocks on dark background"
+      ],
+      "preview_recipe": {
+        "one_screen": "show chalkboard header, chalk formula block, teacher prompt, and a small source-grounded diagram/demo."
+      },
+      "visual_grammar": {
+        "formula": "chalk formula board",
+        "theorem": "chalk framed prompt",
+        "border": "chalk stroke",
+        "radius": "small-medium",
+        "density": "medium",
+        "hero": "chalkboard header",
+        "rhythm": "classroom board",
+        "feature": "chalk formula board",
+        "semantic_block": "chalk framed prompt"
+      }
+    },
+    {
+      "id": "research-atlas",
+      "slug": "research-atlas",
+      "name": "Research Atlas",
+      "mood": [
+        "atlas",
+        "mapped",
+        "research",
+        "structured"
+      ],
+      "archetypes": [
+        "research explainer",
+        "literature overview",
+        "concept map",
+        "figure-rich technical article"
+      ],
+      "formality": "high",
+      "density": "medium-high",
+      "scheme": "atlas/reference system: cool off-white, structured side rail, concept index, notation table, light formula plates, stronger section grid, weak decoration",
+      "layout": {
+        "skeleton": "atlas-reference-grid",
+        "toc": "sidebar-plus-compact-horizontal",
+        "hero": "minimal-atlas-band",
+        "article_width": "790px",
+        "content_width": "1160px",
+        "sidebar": "research-rail"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=STIX+Two+Text:wght@400;500;700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');",
+        "display": "'Libre Franklin', 'Noto Sans SC', system-ui, sans-serif",
+        "heading": "'Libre Franklin', 'Noto Sans SC', system-ui, sans-serif",
+        "body": "'STIX Two Text', 'Noto Serif SC', Georgia, serif",
+        "sans": "'Libre Franklin', 'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2rem,4.2vw,3.45rem)",
+          "h2": "clamp(1.35rem,2.6vw,1.9rem)",
+          "body": "1rem",
+          "caption": ".84rem"
+        },
+        "line_height": {
+          "body": 1.85,
+          "dense": 1.58,
+          "caption": 1.5
+        }
+      },
+      "palette": {
+        "bg": "#f5f8fb",
+        "surface": "#ffffff",
+        "surface_alt": "#eef4f8",
+        "ink": "#162233",
+        "muted": "#596a7d",
+        "rule": "#c6d3df",
+        "accent": "#2f6e8c",
+        "accent_strong": "#1d3f5a",
+        "accent_soft": "#e5eff5",
+        "formula_bg": "#e4eef5",
+        "formula_ink": "#162233",
+        "formula_accent": "#2f6e8c",
+        "theorem_bg": "#f1f7fb",
+        "proof_rule": "#2f6e8c",
+        "highlight_bg": "#e8f1f6",
+        "decor": "#91aebf",
+        "feature_bg": "#e4eef5",
+        "feature_ink": "#162233",
+        "feature_accent": "#2f6e8c",
+        "semantic_bg": "#f1f7fb",
+        "detail_rule": "#2f6e8c"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "theorem_bg/highlight_bg",
+        "contrast": "accent/accent_strong",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "light-atlas-plates",
+        "semantic_boxes": "reference-system-triggered",
+        "decorations": "technical-structure-only",
+        "shadow": "none"
+      },
+      "decorations": {
+        "allowed": [
+          "grid",
+          "axis",
+          "dependency-map",
+          "notation-map",
+          "figure-index",
+          "thin-rule"
+        ],
+        "avoid": [
+          "ornament",
+          "gold-frame",
+          "large-hero",
+          "decorative-prop",
+          "sparkle"
+        ]
+      },
+      "best_for": [
+        "rigorous proofs",
+        "research notes",
+        "paper summaries",
+        "notation-heavy pages"
+      ],
+      "avoid_for": [
+        "playful introductory decks",
+        "brand-heavy editorial pages"
+      ],
+      "aliases": [],
+      "occasion": [
+        "research atlas",
+        "concept map",
+        "survey explainer",
+        "reference note",
+        "figure/citation guide"
+      ],
+      "tone": [
+        "reference",
+        "systematic",
+        "cool",
+        "structured",
+        "atlas"
+      ],
+      "signature_elements": [
+        "research rail as concept index",
+        "notation table feeling",
+        "light atlas formula plate",
+        "structured section grid",
+        "reference/citation panels"
+      ],
+      "component_grammar": {
+        "hero": "Minimal atlas band with hierarchy/code-like metadata, not a SaaS product top bar.",
+        "toc": "Compact horizontal toc plus rail used as concept/reference index.",
+        "formula": "Formulas use light notation plates with borders and equation numbers, not dark stages.",
+        "semantic_blocks": "Figures, notation maps, related concepts, references, theorem remarks, and technical highlights use grid/reference organization.",
+        "decoration": "Limit decoration; use structural lines, grids, axes, dependency maps, and figure-index marks.",
+        "anti_pattern": "Avoid SaaS cards, decorative rings, knowledge-base chrome, or ungrounded dependency lines.",
+        "generic_use": "Use for reference systems, concept maps, documentation, structured research explainers, and index-heavy articles."
+      },
+      "risk_notes": [
+        "needs enough structure to justify atlas treatment"
+      ],
+      "preview_recipe": {
+        "one_screen": "show rail index, numbered formula plate, notation table, and reference/related-concept blocks."
+      },
+      "visual_grammar": {
+        "formula": "light atlas notation plate",
+        "theorem": "reference note with grid line",
+        "border": "structured grid lines",
+        "radius": "tiny-small",
+        "density": "medium-high",
+        "hero": "atlas metadata band",
+        "rhythm": "index/reference system",
+        "feature": "light atlas notation plate",
+        "semantic_block": "reference note with grid line"
+      }
+    },
+    {
+      "id": "broadsheet-dense",
+      "slug": "broadsheet-dense",
+      "aliases": [
+        "algebra-broadsheet"
+      ],
+      "name": "Broadsheet Dense",
+      "mood": [
+        "broadsheet",
+        "dense",
+        "high-contrast",
+        "reference"
+      ],
+      "archetypes": [
+        "dense reference",
+        "formula sheet",
+        "technical map",
+        "compact report"
+      ],
+      "formality": "medium-high",
+      "density": "medium",
+      "scheme": "dense print broadsheet: newspaper worksheet grid, ledger-like theorem panels, strong rules, reduced orange accent, slate formula blocks instead of black CTA panels",
+      "layout": {
+        "skeleton": "broadsheet-dense-horizontal-toc",
+        "toc": "horizontal-broadsheet",
+        "hero": "compact-broadsheet",
+        "article_width": "860px",
+        "content_width": "1040px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2.1rem,5vw,3.6rem)",
+          "h2": "clamp(1.4rem,3vw,2rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.9,
+          "dense": 1.62,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#eee7d7",
+        "surface": "#fffaf0",
+        "surface_alt": "#eadfca",
+        "ink": "#141414",
+        "muted": "#625a4c",
+        "rule": "#2d2d2d",
+        "accent": "#a84c2a",
+        "accent_strong": "#263447",
+        "accent_soft": "#efe1cf",
+        "formula_bg": "#263447",
+        "formula_ink": "#f7efe2",
+        "formula_accent": "#caa76f",
+        "theorem_bg": "#fff7e8",
+        "proof_rule": "#2d2d2d",
+        "highlight_bg": "#eadfca",
+        "decor": "#b78d58",
+        "feature_bg": "#263447",
+        "feature_ink": "#f7efe2",
+        "feature_accent": "#caa76f",
+        "semantic_bg": "#fff7e8",
+        "detail_rule": "#2d2d2d"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "dense-ledger-plates",
+        "semantic_boxes": "formula-map-and-theorem-ledger",
+        "decorations": "rules-grids-only",
+        "shadow": "none"
+      },
+      "decorations": {
+        "allowed": [
+          "circle",
+          "arc",
+          "angle",
+          "axis",
+          "projection",
+          "geometric-line-art"
+        ],
+        "avoid": [
+          "feather",
+          "planet",
+          "sparkle",
+          "glass-sphere",
+          "random-blob"
+        ]
+      },
+      "best_for": [
+        "narrative math writing",
+        "educational articles",
+        "mixed prose and formula pages"
+      ],
+      "avoid_for": [
+        "pure theorem papers",
+        "very dense formula sheets"
+      ],
+      "occasion": [
+        "formula sheet",
+        "algebra reference",
+        "dense theorem map",
+        "worksheet",
+        "technical broadsheet"
+      ],
+      "tone": [
+        "dense",
+        "print",
+        "newspaper",
+        "ledger",
+        "academic-worksheet"
+      ],
+      "signature_elements": [
+        "newspaper-like rules",
+        "ledger/table density",
+        "slate formula blocks",
+        "compact theorem listing",
+        "strong black rule system"
+      ],
+      "component_grammar": {
+        "hero": "Compact broadsheet masthead with strong rule; no soft editorial hero.",
+        "toc": "Horizontal rule-based toc like section index.",
+        "formula": "Dense formulas use slate ledger plates and compact labels; avoid bottom-heavy black holes.",
+        "semantic_blocks": "Formula-blocks, theorem maps, compare tables, and key-points may carry higher density with grid/table rhythm.",
+        "decoration": "Use rules, grids, axes, or algebraic construction marks only when source-grounded.",
+        "anti_pattern": "No black CTA feeling, no bright orange jumps, no soft companion warmth.",
+        "generic_use": "Use for dense reports, worksheets, ledgers, reference sheets, formula maps, and table-heavy pages."
+      },
+      "risk_notes": [
+        "can feel too severe for warm education pages"
+      ],
+      "preview_recipe": {
+        "one_screen": "show compact masthead, dense formula ledger, strong rules, and table/compare/theorem map rhythm."
+      },
+      "visual_grammar": {
+        "formula": "slate ledger plate",
+        "theorem": "compact ledger theorem",
+        "border": "newspaper strong rule",
+        "radius": "tiny",
+        "density": "high",
+        "hero": "broadsheet masthead",
+        "rhythm": "grid/table density",
+        "feature": "slate ledger plate",
+        "semantic_block": "compact ledger theorem"
+      }
+    },
+    {
+      "id": "course-companion",
+      "slug": "course-companion",
+      "aliases": [
+        "course-companion-editorial",
+        "course-companion"
+      ],
+      "name": "Course Companion",
+      "mood": [
+        "warm",
+        "narrative",
+        "companion",
+        "reflective",
+        "structured"
+      ],
+      "archetypes": [
+        "course companion article",
+        "learning journal",
+        "newsletter",
+        "teacher-guided explainer",
+        "reflection article"
+      ],
+      "formality": "medium",
+      "density": "medium",
+      "scheme": "teacher-guided companion notes: warm paper, low hero, teacher quote strip, annotation margin feeling, concept bridge, reflection question, underlined key ideas",
+      "layout": {
+        "skeleton": "course-companion-annotated-article",
+        "toc": "horizontal-course-tabs",
+        "hero": "low-companion",
+        "article_width": "850px",
+        "content_width": "1040px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2rem,4.8vw,3.3rem)",
+          "h2": "clamp(1.35rem,2.9vw,1.95rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.88,
+          "dense": 1.64,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#f5eddf",
+        "surface": "#fff9ee",
+        "surface_alt": "#efe2cd",
+        "ink": "#282118",
+        "muted": "#746756",
+        "rule": "#cdbb9a",
+        "accent": "#a66d2f",
+        "accent_strong": "#5b371c",
+        "accent_soft": "#f4e2c2",
+        "formula_bg": "#ead8b9",
+        "formula_ink": "#282118",
+        "formula_accent": "#a66d2f",
+        "theorem_bg": "#fff3dd",
+        "proof_rule": "#a66d2f",
+        "highlight_bg": "#f7e8ca",
+        "decor": "#c9a56a",
+        "feature_bg": "#ead8b9",
+        "feature_ink": "#282118",
+        "feature_accent": "#a66d2f",
+        "semantic_bg": "#fff3dd",
+        "detail_rule": "#a66d2f"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "approachable-grid-paper",
+        "semantic_boxes": "course-companion-primary",
+        "decorations": "gentle-source-grounded-annotation",
+        "shadow": "minimal-warm"
+      },
+      "decorations": {
+        "allowed": [
+          "arc",
+          "angle",
+          "axis",
+          "circle",
+          "concept-line-art"
+        ],
+        "avoid": [
+          "sparkle",
+          "glass-sphere",
+          "random-blob",
+          "unrelated-illustration"
+        ]
+      },
+      "best_for": [
+        "course companion essays",
+        "reflective math newsletters",
+        "teacher-guided concept explainers"
+      ],
+      "avoid_for": [
+        "dense theorem sheets",
+        "formal research notes"
+      ],
+      "occasion": [
+        "course companion article",
+        "teacher-guided explainer",
+        "math reflection",
+        "learning newsletter",
+        "course handout"
+      ],
+      "tone": [
+        "warm",
+        "teacher-guided",
+        "reflective",
+        "annotated",
+        "companion"
+      ],
+      "signature_elements": [
+        "teacher quote strip",
+        "annotation margin feeling",
+        "concept bridge block",
+        "reflection question ending",
+        "low warm hero"
+      ],
+      "component_grammar": {
+        "hero": "Low-weight course header; quickly enter the lesson instead of a formal editorial masthead.",
+        "toc": "Horizontal course tabs with gentle underlines and chapter/lesson rhythm.",
+        "formula": "Formulas are approachable concept anchors on warm grid/paper planes, not heavy stages.",
+        "semantic_blocks": "Teacher quotes, life examples, concept bridges, course themes, reflection questions, and margin notes are first-class.",
+        "decoration": "Gentle underline, margin-note rule, arcs, axes, or concept line art only when source supports them.",
+        "anti_pattern": "Do not leave it as a beige version of Math Editorial; it needs annotation/course grammar.",
+        "generic_use": "Use for teacher-guided courses, newsletters, onboarding explainers, learning reflections, and guided lessons."
+      },
+      "risk_notes": [
+        "avoid using for cold technical reports",
+        "do not invent reflection questions if source lacks them"
+      ],
+      "preview_recipe": {
+        "one_screen": "show low course header, teacher quote strip, formula on grid paper, concept bridge, and reflection question."
+      },
+      "visual_grammar": {
+        "formula": "warm grid-paper concept anchor",
+        "theorem": "lesson note / concept bridge",
+        "border": "underlines and note borders",
+        "radius": "soft-medium",
+        "density": "medium",
+        "hero": "low course header",
+        "rhythm": "teacher-guided annotated lesson",
+        "feature": "warm grid-paper concept anchor",
+        "semantic_block": "lesson note / concept bridge"
+      }
+    },
+    {
+      "id": "transcript-companion",
+      "slug": "transcript-companion",
+      "aliases": [
+        "voice-transcript",
+        "meeting-companion",
+        "asr-companion",
+        "lecture-transcript",
+        "transcript"
+      ],
+      "name": "Transcript Companion",
+      "mood": [
+        "organized",
+        "course-like",
+        "calm",
+        "speaker-aware",
+        "reviewable"
+      ],
+      "archetypes": [
+        "voice transcript",
+        "meeting notes",
+        "class transcript",
+        "interview notes",
+        "webinar recap",
+        "workshop notes"
+      ],
+      "formality": "medium",
+      "density": "medium-high",
+      "scheme": "layered transcript companion: visible map and key blocks, folded lightly cleaned speaker groups, side color rails, review-friendly notes",
+      "layout": {
+        "skeleton": "course-map-speaker-stream",
+        "toc": "short-horizontal-map",
+        "hero": "readable-title-band",
+        "article_width": "860px",
+        "content_width": "1040px",
+        "sidebar": "none"
+      },
+      "typography": {
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap');",
+        "display": "'Playfair Display', 'Noto Serif SC', Georgia, serif",
+        "heading": "'Noto Serif SC', 'Source Han Serif SC', Songti SC, serif",
+        "body": "'Noto Serif SC', 'Source Han Serif SC', Georgia, serif",
+        "sans": "'Noto Sans SC', system-ui, sans-serif",
+        "mono": "'DM Mono', 'JetBrains Mono', ui-monospace, monospace",
+        "scale": {
+          "h1": "clamp(2rem,4.8vw,3.3rem)",
+          "h2": "clamp(1.35rem,2.9vw,1.95rem)",
+          "body": "1rem",
+          "caption": ".86rem"
+        },
+        "line_height": {
+          "body": 1.88,
+          "dense": 1.64,
+          "caption": 1.55
+        }
+      },
+      "palette": {
+        "bg": "#f5efe7",
+        "surface": "#fffaf2",
+        "surface_alt": "#ebe2d3",
+        "ink": "#1f2430",
+        "muted": "#6f6a61",
+        "rule": "#d7c5ac",
+        "accent": "#b06a35",
+        "accent_strong": "#24384d",
+        "accent_soft": "#f0dfca",
+        "formula_bg": "#ead8b9",
+        "formula_ink": "#282118",
+        "formula_accent": "#a66d2f",
+        "theorem_bg": "#fff3dd",
+        "proof_rule": "#a66d2f",
+        "highlight_bg": "#f3e4cf",
+        "decor": "#c99763",
+        "feature_bg": "#ead8b9",
+        "feature_ink": "#282118",
+        "feature_accent": "#a66d2f",
+        "semantic_bg": "#fff7ea",
+        "detail_rule": "#a66d2f"
+      },
+      "tonal_planes": {
+        "base": "bg",
+        "surface": "surface",
+        "emphasis": "highlight_bg/theorem_bg",
+        "contrast": "formula_bg",
+        "decor": "decor"
+      },
+      "component_budget": {
+        "routine_cards": "avoid",
+        "formula_panels": "approachable-grid-paper",
+        "semantic_boxes": "course-companion-primary",
+        "decorations": "gentle-source-grounded-annotation",
+        "shadow": "minimal-warm"
+      },
+      "decorations": {
+        "allowed": [
+          "arc",
+          "angle",
+          "axis",
+          "circle",
+          "concept-line-art"
+        ],
+        "avoid": [
+          "sparkle",
+          "glass-sphere",
+          "random-blob",
+          "unrelated-illustration"
+        ]
+      },
+      "best_for": [
+        "long ASR transcripts",
+        "meeting notes",
+        "class recordings",
+        "multi-speaker discussions",
+        "lecture companion pages"
+      ],
+      "avoid_for": [
+        "short polished essays",
+        "documents where speaker identity is irrelevant"
+      ],
+      "occasion": [
+        "long lecture transcript",
+        "meeting recap",
+        "training workshop notes",
+        "speaker-aware course companion"
+      ],
+      "tone": [
+        "clear",
+        "organized",
+        "speaker-aware",
+        "calm",
+        "traceable"
+      ],
+      "signature_elements": [
+        "course map",
+        "grouped speaker side rails",
+        "folded narration",
+        "decision/task panels",
+        "timeline or agenda rail"
+      ],
+      "component_grammar": {
+        "hero": "Readable title band; no process label explaining transcript organization in final UI.",
+        "toc": "Short map of real phases; no micro-entry for greetings or closing logistics.",
+        "formula": "Use normal semantic formula treatment only when the transcript contains structural formulas.",
+        "semantic_blocks": "Visible layer uses course maps, key claims, examples, decisions, and tasks; details hold cleaned speaker narration.",
+        "decoration": "Low-saturation rails, timeline dots, and quiet dividers; no chat bubbles unless source is explicitly chat-like.",
+        "speaker_stream": "Grouped side color rails. Consecutive paragraphs by the same speaker share one label and one rail.",
+        "anti_pattern": "Do not display every utterance as a wall of raw paragraphs or tag every paragraph with the same speaker.",
+        "generic_use": "For ASR, meetings, interviews, and long workshops where source must remain traceable but visible reading needs structure.",
+        "feature": "One compact map or agenda stage, then source-grounded blocks and collapsible narration."
+      },
+      "risk_notes": [
+        "avoid over-summarizing cleaned narration",
+        "do not flatten multiple voices",
+        "preserve source files when cleaning"
+      ],
+      "preview_recipe": {
+        "one_screen": "show title, agenda/map, one speaker rail group, one decision/example card, and a folded details area."
+      },
+      "visual_grammar": {
+        "formula": "calm semantic row when needed",
+        "theorem": "soft course note only when source supports it",
+        "border": "side rails plus soft dividers",
+        "radius": "medium",
+        "density": "medium-high",
+        "hero": "readable course band",
+        "rhythm": "layered transcript",
+        "feature": "course map",
+        "semantic_block": "speaker-aware grouped note"
+      }
+    }
+  ],
+  "design_stage": "profile-component-grammar-and-usable-renderer",
+  "profile_grammar_policy": {
+    "principle": "A profile must be a closed visual system, not a palette swap.",
+    "must_differ_by": [
+      "feature/formula treatment",
+      "semantic block grammar",
+      "border language",
+      "radius",
+      "density",
+      "hero weight",
+      "annotation rhythm",
+      "decoration vocabulary"
+    ],
+    "anti_pattern": "Do not let all profiles collapse into the same SaaS card layout with different hues.",
+    "fallback": "When no profile is specified, recommend candidates and show real-content previews before final rendering when taste is ambiguous."
+  },
+  "usable_workflow_policy": {
+    "primary_command": "python scripts/render_semantic_html.py manifest.json output.html --profile auto",
+    "scope_limits": [
+      "no editing UI by default",
+      "no Cloudflare deployment by default",
+      "no PDF/export button by default"
+    ],
+    "report": "The renderer writes output.report.json with selected profile, recommendations, validation, QA, and generated files.",
+    "optional_features": {
+      "editable": "enabled only by --editable or manifest features.editable=true; adds localStorage autosave and local HTML export",
+      "cloudflare_pages": "enabled only by --deploy cloudflare or explicit user request; uses scripts/deploy_cloudflare.sh and Wrangler Pages Direct Upload"
+    }
+  },
+  "toc_policy": {
+    "principle": "Only load-bearing conceptual phases appear in the TOC.",
+    "avoid": [
+      "greeting",
+      "opening note",
+      "closing prompt",
+      "share/reflection-only sections",
+      "one-paragraph micro sections"
+    ],
+    "short_documents": "Use no TOC or 2-3 entries when the document is brief."
+  },
+  "emphasis_policy": {
+    "ordinary_inline_fragments": "Do not box routine numbers, ratios, percentages, or equations inside running prose.",
+    "formula_row": "Use for standalone examples after a colon or source-emphasized equation rows.",
+    "feature_panel": "Use only for core formula, definition, key claim, comparison, or figure-worthy material.",
+    "inline_highlight": "Use for short clauses that must stay in the sentence."
+  },
+  "transcript_policy": {
+    "visible_layer": "map, agenda, key claims, examples, decisions/tasks, method ladders, or discussion summary",
+    "folded_layer": "lightly cleaned speaker-group narration when permitted; preserve source file for traceability",
+    "speaker_style": "grouped side color rails; one label per continuous run; re-label only when speaker changes",
+    "cleaning_boundary": "remove fillers/ASR glitches/duplication, not core sequence/mood/examples/questions/answers"
+  },
+  "identifier_policy": {
+    "primary": "id",
+    "compatibility": "slug is retained for older manifests, aliases, and scripts",
+    "rule": "id and slug must both be non-empty kebab-case strings; scripts must resolve id first and then slug."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "title": "产品评审会：从用户反馈到改版路线",
+  "subtitle": "一份多人会议记录整理示例：保留讨论过程，同时用主线地图和发言色轨降低阅读压力。",
+  "language": "zh-CN",
+  "source_type": "meeting-notes",
+  "profile": "transcript-companion",
+  "features": {
+    "editable": false
+  },
+  "sections": [
+    {
+      "title": "会议主线",
+      "blocks": [
+        {
+          "type": "key-points",
+          "items": [
+            {
+              "title": "问题",
+              "text": "用户在首次设置时容易卡住，反馈集中在术语、步骤顺序和保存状态。"
+            },
+            {
+              "title": "判断",
+              "text": "本轮不追求大改，而是先降低首次使用摩擦。"
+            },
+            {
+              "title": "行动",
+              "text": "整理三项改版任务，并在下一次评审原型。"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "tag": "当前",
+              "title": "流程完整但重",
+              "text": "步骤说明较多，新用户需要反复确认。"
+            },
+            {
+              "tag": "改版",
+              "title": "先完成再解释",
+              "text": "先让用户走完核心路径，再补充高级设置。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "发言整理",
+      "blocks": [
+        {
+          "type": "speaker-stream",
+          "title": "轻整理发言记录",
+          "groups": [
+            {
+              "speaker": "A",
+              "role": "host",
+              "text": "我们先聚焦最近最集中的反馈。用户不是完全不会用，而是在第一步就不确定自己有没有填对。\n\n所以今天只讨论首次设置，不展开高级功能。"
+            },
+            {
+              "speaker": "B",
+              "role": "participant",
+              "text": "我看了客服记录，很多人问的是同一个点：保存以后页面没有给足够明确的反馈。"
+            },
+            {
+              "speaker": "C",
+              "role": "participant",
+              "text": "我建议把保存成功提示前置，同时把术语解释放到右侧，不要挡住主流程。"
+            },
+            {
+              "speaker": "A",
+              "role": "host",
+              "text": "方向可以。我们把任务拆成三件事：提示文案、保存反馈、右侧说明。下一次看原型。"
+            },
+            {
+              "speaker": "D",
+              "role": "assistant",
+              "text": "我会整理会议纪要，并把三项任务放进看板。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "任务清单",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "改写首次设置页提示文案",
+            "补充保存成功状态",
+            "设计右侧术语说明区域",
+            "下一次评审低保真原型"
+          ]
+        }
+      ]
+    }
+  ]
+}

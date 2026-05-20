@@ -1,0 +1,69 @@
+{
+  "title": "旅行打包清单：三天两夜轻装版",
+  "subtitle": "把短途旅行准备拆成高密度、可勾选、边界清晰的任务卡。",
+  "language": "zh-CN",
+  "source_type": "checklist",
+  "profile": "problem-cards",
+  "keywords": [],
+  "sections": [
+    {
+      "title": "核心物品",
+      "blocks": [
+        {
+          "type": "checklist",
+          "title": "必带",
+          "items": [
+            {
+              "text": "身份证 / 护照 / 证件复印件",
+              "checked": true
+            },
+            {
+              "text": "手机、充电器、数据线、充电宝",
+              "checked": true
+            },
+            {
+              "text": "银行卡、少量现金、医保卡"
+            },
+            {
+              "text": "车票、酒店确认单、景点预约记录"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "衣物",
+          "items": [
+            "上衣 × 3",
+            "裤子 × 2",
+            "内衣 / 袜子 × 3",
+            "轻便外套",
+            "睡衣",
+            "备用鞋袋"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "出发前检查",
+      "blocks": [
+        {
+          "type": "chain",
+          "items": [
+            {
+              "title": "T-1 天",
+              "text": "查询天气，确认交通时间，给所有电子设备充电。"
+            },
+            {
+              "title": "出发当天",
+              "text": "检查证件、票据和充电宝，把重要物品放在随身包。"
+            },
+            {
+              "title": "到达后",
+              "text": "保存酒店地址，设置当地交通卡或地图收藏点。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

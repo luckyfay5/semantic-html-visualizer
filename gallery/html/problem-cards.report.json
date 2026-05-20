@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic-html-visualizer-open-source/gallery/examples/problem-cards.manifest.json",
+  "chosen_profile": "problem-cards",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/problem-cards.html"
+  },
+  "recommendation": {
+    "manifest_title": "旅行打包清单：三天两夜轻装版",
+    "source_type": "checklist",
+    "signals": {
+      "block_count": 12,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 2,
+      "visual_count": 0,
+      "report_count": 0,
+      "block_types": [
+        "chain",
+        "checklist",
+        "paragraph"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "problem-cards",
+        "name": "Problem Cards",
+        "score": 0.277,
+        "raw_score": 8.3,
+        "why": [
+          "matches block types: checklist",
+          "problem/hint/solution structure present"
+        ],
+        "risk": [
+          "not ideal for prose-first essays"
+        ],
+        "signature_elements": [
+          "compact problem header",
+          "hard blue borders",
+          "small radius cards",
+          "hint/solution grid",
+          "higher information density"
+        ],
+        "preview_recipe": {
+          "one_screen": "show problem statement, conditions/goal rows, hard formula box, and hint/solution blocks."
+        }
+      },
+      {
+        "profile": "editorial-warm",
+        "name": "Editorial Warm",
+        "score": 0.077,
+        "raw_score": 2.3,
+        "why": [
+          "matches block types: paragraph"
+        ],
+        "risk": [
+          "avoid turning ordinary paragraphs into cards",
+          "use high-contrast feature panels sparingly"
+        ],
+        "signature_elements": [
+          "publication masthead line",
+          "short navy identity bar",
+          "rare dark formula stage with fine frame",
+          "section number plus hairline rule",
+          "open long-form prose rhythm"
+        ],
+        "preview_recipe": {
+          "one_screen": "show a short masthead, section rule, one dark formula stage, and one refined theorem/highlight note."
+        }
+      },
+      {
+        "profile": "designed-editorial",
+        "name": "Designed Editorial",
+        "score": 0,
+        "raw_score": 0.0,
+        "why": [
+          "general profile compatibility"
+        ],
+        "risk": [
+          "do not add unrelated decorative props",
+          "avoid small low-contrast accent text"
+        ],
+        "signature_elements": [
+          "numbered horizontal contents markers",
+          "content-grounded geometry line art",
+          "short designed navy head",
+          "stronger formula highlight",
+          "warm editorial body"
+        ],
+        "preview_recipe": {
+          "one_screen": "show numbered horizontal toc, a formula plate, and one source-grounded geometry/demo or comparison."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null
+}

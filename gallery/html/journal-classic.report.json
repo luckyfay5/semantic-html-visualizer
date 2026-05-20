@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic-html-visualizer-open-source/gallery/examples/journal-classic.manifest.json",
+  "chosen_profile": "journal-classic",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic-html-visualizer-open-source/gallery/html/journal-classic.html"
+  },
+  "recommendation": {
+    "manifest_title": "家庭阅读计划：如何让阅读成为长期习惯",
+    "source_type": "article",
+    "signals": {
+      "block_count": 6,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 0,
+      "problem_count": 0,
+      "visual_count": 0,
+      "report_count": 0,
+      "block_types": [
+        "highlight",
+        "paragraph",
+        "quote"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "editorial-warm",
+        "name": "Editorial Warm",
+        "score": 0.323,
+        "raw_score": 9.7,
+        "why": [
+          "matches block types: highlight, paragraph, quote",
+          "matches text hints: article, 文章"
+        ],
+        "risk": [
+          "avoid turning ordinary paragraphs into cards",
+          "use high-contrast feature panels sparingly"
+        ],
+        "signature_elements": [
+          "publication masthead line",
+          "short navy identity bar",
+          "rare dark formula stage with fine frame",
+          "section number plus hairline rule",
+          "open long-form prose rhythm"
+        ],
+        "preview_recipe": {
+          "one_screen": "show a short masthead, section rule, one dark formula stage, and one refined theorem/highlight note."
+        }
+      },
+      {
+        "profile": "designed-editorial",
+        "name": "Designed Editorial",
+        "score": 0,
+        "raw_score": 0.0,
+        "why": [
+          "general profile compatibility"
+        ],
+        "risk": [
+          "do not add unrelated decorative props",
+          "avoid small low-contrast accent text"
+        ],
+        "signature_elements": [
+          "numbered horizontal contents markers",
+          "content-grounded geometry line art",
+          "short designed navy head",
+          "stronger formula highlight",
+          "warm editorial body"
+        ],
+        "preview_recipe": {
+          "one_screen": "show numbered horizontal toc, a formula plate, and one source-grounded geometry/demo or comparison."
+        }
+      },
+      {
+        "profile": "research-minimal",
+        "name": "Research Minimal",
+        "score": 0,
+        "raw_score": 0.0,
+        "why": [
+          "general profile compatibility"
+        ],
+        "risk": [
+          "can feel cold for reflective course writing",
+          "avoid large decorative hero"
+        ],
+        "signature_elements": [
+          "minimal title band",
+          "research rail",
+          "near-monochrome palette",
+          "left-rule theorem blocks",
+          "numbered light formulas"
+        ],
+        "preview_recipe": {
+          "one_screen": "show title band, research rail, numbered formula, and a left-rule definition/theorem."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null
+}

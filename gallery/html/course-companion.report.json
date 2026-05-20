@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "manifest": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/examples/course-companion.manifest.json",
+  "chosen_profile": "course-companion",
+  "profile_source": "cli",
+  "generated_files": {
+    "html": "/mnt/data/semantic_update_build/src/semantic-html-visualizer/gallery/html/course-companion.html"
+  },
+  "features": {
+    "editable": false,
+    "deploy": "none"
+  },
+  "recommendation": {
+    "manifest_title": "新手摄影入门：光圈、快门与 ISO",
+    "source_type": "course-note",
+    "signals": {
+      "block_count": 9,
+      "math_count": 0,
+      "formal_count": 0,
+      "course_count": 3,
+      "problem_count": 1,
+      "visual_count": 1,
+      "report_count": 0,
+      "block_types": [
+        "checklist",
+        "compare",
+        "concept-bridge",
+        "paragraph",
+        "reflection-question",
+        "teacher-quote"
+      ]
+    },
+    "candidates": [
+      {
+        "profile": "course-companion",
+        "name": "Course Companion",
+        "score": 0.67,
+        "raw_score": 20.1,
+        "why": [
+          "matches block types: concept-bridge, reflection-question, teacher-quote",
+          "matches text hints: course, 老师, 反思",
+          "course/teacher/reflection blocks present"
+        ],
+        "risk": [
+          "avoid using for cold technical reports",
+          "do not invent reflection questions if source lacks them"
+        ],
+        "signature_elements": [
+          "teacher quote strip",
+          "annotation margin feeling",
+          "concept bridge block",
+          "reflection question ending",
+          "low warm hero"
+        ],
+        "preview_recipe": {
+          "one_screen": "show low course header, teacher quote strip, formula on grid paper, concept bridge, and reflection question."
+        }
+      },
+      {
+        "profile": "problem-cards",
+        "name": "Problem Cards",
+        "score": 0.223,
+        "raw_score": 6.7,
+        "why": [
+          "matches block types: checklist",
+          "matches text hints: 练习",
+          "problem/hint/solution structure present"
+        ],
+        "risk": [
+          "not ideal for prose-first essays"
+        ],
+        "signature_elements": [
+          "compact problem header",
+          "hard blue borders",
+          "small radius cards",
+          "hint/solution grid",
+          "higher information density"
+        ],
+        "preview_recipe": {
+          "one_screen": "show problem statement, conditions/goal rows, hard formula box, and hint/solution blocks."
+        }
+      },
+      {
+        "profile": "blackboard-studio",
+        "name": "Blackboard Studio",
+        "score": 0.2,
+        "raw_score": 6.0,
+        "why": [
+          "matches block types: concept-bridge, teacher-quote",
+          "matches text hints: 课堂"
+        ],
+        "risk": [
+          "check contrast on light semantic cards",
+          "avoid long text blocks on dark background"
+        ],
+        "signature_elements": [
+          "chalk formula board",
+          "dusty yellow teacher prompt",
+          "chalk-stroke borders",
+          "low-brightness blackboard texture",
+          "classroom thinking questions"
+        ],
+        "preview_recipe": {
+          "one_screen": "show chalkboard header, chalk formula block, teacher prompt, and a small source-grounded diagram/demo."
+        }
+      }
+    ]
+  },
+  "previews": null,
+  "validation": null,
+  "qa": null,
+  "deploy": null
+}

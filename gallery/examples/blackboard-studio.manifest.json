@@ -1,0 +1,52 @@
+{
+  "title": "厨房基础课：认识常见刀工",
+  "subtitle": "一节黑板课堂感的生活技能课，讲清切片、切丝、切丁和安全要点。",
+  "language": "zh-CN",
+  "source_type": "course-note",
+  "profile": "blackboard-studio",
+  "keywords": [],
+  "sections": [
+    {
+      "title": "课堂目标",
+      "blocks": [
+        {
+          "type": "teacher-quote",
+          "quote": "不要先追求速度，先让每一刀都稳定、可控、厚薄接近。",
+          "cite": "厨房基础课"
+        },
+        {
+          "type": "key-points",
+          "items": [
+            {
+              "title": "切片",
+              "text": "厚薄均匀，适合黄瓜、土豆、蘑菇。"
+            },
+            {
+              "title": "切丝",
+              "text": "先切片再码齐切细，适合胡萝卜、土豆。"
+            },
+            {
+              "title": "切丁",
+              "text": "先条后丁，大小一致，受热更均匀。"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "安全提示",
+          "text": "左手手指微弯，用指节抵住刀面；刀尖不要离开砧板太远。"
+        }
+      ]
+    },
+    {
+      "title": "课后练习",
+      "blocks": [
+        {
+          "type": "reflection-question",
+          "title": "练习问题",
+          "text": "选择一种你最不熟悉的刀工，切一小盘食材并记录厚薄是否一致。"
+        }
+      ]
+    }
+  ]
+}
